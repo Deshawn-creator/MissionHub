@@ -44,6 +44,8 @@
             .car-feature { grid-template-columns: 1fr; gap: 18px; }
         }
     </style>
+    <link rel="stylesheet" href="guides.css">
+    <script src="guides.js" defer></script>
 </head>
 
 <body>
@@ -66,7 +68,14 @@
     <div class="nav-links">
        <a href="index.html" class="active" aria-current="page">Home</a>
         <a href="index.html#games">Games</a>
-        <a href="#featured-guides">Guides</a>
+        <details class="guide-menu">
+                <summary>Guides</summary>
+                <div class="guide-options">
+                    <a href="gta6-directory.html#walkthroughs">Walkthroughs</a>
+                    <a href="gta6-directory.html#side-missions">Side Missions</a>
+                    <a href="gta6-directory.html#achievements">100% Achievements</a>
+                </div>
+            </details>
             <a href="gta6-cars.html">GTA VI Cars</a>
     </div>
 

@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>GTA 6 Mission Directory | VantaZero</title>
+    <title>GTA 6 Guides | VantaZero</title>
 
     <meta name="description"
           content="Search 99 unverified GTA 6 practice walkthroughs by mission name on VantaZero.">
@@ -134,6 +134,8 @@
             margin-top: 18px;
         }
     </style>
+    <link rel="stylesheet" href="guides.css">
+    <script src="guides.js" defer></script>
 </head>
 
 <body id="top">
@@ -155,11 +157,14 @@
                 <a href="index.html">Home</a>
                 <a href="index.html#games">Games</a>
                 <a href="gta6.html">GTA 6</a>
-                <a href="gta6-directory.html"
-                   class="active"
-                   aria-current="page">
-                    Guides
-                </a>
+                <details class="guide-menu">
+                <summary>Guides</summary>
+                <div class="guide-options">
+                    <a href="gta6-directory.html#walkthroughs">Walkthroughs</a>
+                    <a href="gta6-directory.html#side-missions">Side Missions</a>
+                    <a href="gta6-directory.html#achievements">100% Achievements</a>
+                </div>
+            </details>
             <a href="gta6-cars.html">Cars</a>
             </div>
 
@@ -170,13 +175,16 @@
     <main id="main-content" class="directory-container">
 
         <div class="directory-heading">
-            <h1 id="directoryTitle" tabindex="-1">GTA 6 Mission Walkthroughs</h1>
+            <h1 id="directoryTitle" tabindex="-1">GTA 6 Guides</h1>
 
-            <p>
-                Select a mission title to expand its objectives.
-            </p>
+            <nav class="guide-tabs" aria-label="Guide categories">
+                <a id="walkthroughs" href="#walkthroughs">Walkthroughs</a>
+                <a id="side-missions" href="#side-missions">Side Missions</a>
+                <a id="achievements" href="#achievements">100% Achievements</a>
+            </nav>
         </div>
 
+        <div data-guide="walkthroughs">
         <section id="playthrough-update" class="directory-card" aria-labelledby="playthrough-update-title">
             <div class="directory-walkthrough">
                 <h2 id="playthrough-update-title">About the walkthroughs</h2>
@@ -1609,6 +1617,15 @@
             aria-label="Mission directory pages">
         </nav>
 
+        </div>
+        <section data-guide="side-missions" class="directory-card" hidden>
+            <h2>Side Missions</h2>
+            <p>Coming Soon</p>
+        </section>
+        <section data-guide="achievements" class="directory-card" hidden>
+            <h2>100% Achievements</h2>
+            <p>Coming Soon</p>
+        </section>
     </main>
 
     <!-- Back to Top -->
