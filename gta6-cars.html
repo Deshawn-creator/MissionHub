@@ -35,6 +35,10 @@
 .places h3{font-size:1.25rem;color:var(--paint);margin:4px 0}
 .places b{color:white}
 @media(max-width:600px){.cars th,.cars td{padding:10px 3px;font-size:.86rem}.cars th:first-child{width:37%}.cars table{line-height:1.35}}
+.places img{width:100%;height:auto;display:block;border-radius:9px;margin-top:12px}
+.cars .fee{display:flex;justify-content:space-between;border-bottom:1px solid #34465f;padding-bottom:10px}
+.cars .pin{display:block;background:#203951;color:#b9f4ff;border-radius:8px;padding:12px;margin:16px 0;font-weight:700}
+.cost{display:block;font-size:.85rem;color:#becde0;font-weight:400}
 </style></head>
 
 <body>
@@ -70,22 +74,43 @@
 <h1>Car stats &amp; locations</h1>
 <p>Take the <a href="#purple">Purple Drank Emerus</a> for tight city turns, the <a href="#widow">Black Widow</a> or <a href="#sea">Seaspray</a> for mixed routes, and <a href="#thrax">Andrew Node’s Thrax</a> for long straights.</p>
 <h2 id="compare">Compare five cars</h2>
-<p>Reported ratings out of 10. Handling refers to asphalt. Bold numbers lead each column. Select a car for directions.</p>
+<p>Reported ratings out of 10. Handling refers to asphalt. Bold numbers lead each column. Prices under each name are reported registration fees. Select a car for directions.</p>
 <table aria-label="Reported GTA VI car ratings out of ten"><thead><tr><th scope="col">Car</th><th scope="col">Speed</th><th scope="col">Accel.</th><th scope="col">Handling</th></tr></thead>
-<tbody><tr style="--paint:#cc9aff"><th scope="row"><a href="#purple">Purple Drank Emerus</a></th><td>8.5</td><td>8.4</td><td><strong>8.8</strong></td></tr>
-<tr style="--paint:#ff8299"><th scope="row"><a href="#widow">Black Widow Emerus</a></th><td>8.9</td><td>8.6</td><td>8.4</td></tr>
-<tr style="--paint:#6ce5ff"><th scope="row"><a href="#thrax">Andrew Node’s Thrax</a></th><td><strong>9.2</strong></td><td><strong>8.9</strong></td><td>7.5</td></tr>
-<tr style="--paint:#62e6c3"><th scope="row"><a href="#sea">Seaspray Emerus</a></th><td>8.9</td><td>8.6</td><td>8.4</td></tr>
-<tr style="--paint:#ffa37d"><th scope="row"><a href="#ruby">Royal Ruby Emerus</a></th><td>8.6</td><td>8.4</td><td>8.4</td></tr></tbody></table>
+<tbody><tr style="--paint:#cc9aff"><th scope="row"><a href="#purple">Purple Drank Emerus</a><span class="cost">$29,900</span></th><td>8.5</td><td>8.4</td><td><strong>8.8</strong></td></tr>
+<tr style="--paint:#ff8299"><th scope="row"><a href="#widow">Black Widow Emerus</a><span class="cost">$29,900</span></th><td>8.9</td><td>8.6</td><td>8.4</td></tr>
+<tr style="--paint:#6ce5ff"><th scope="row"><a href="#thrax">Andrew Node’s Thrax</a><span class="cost">$70,000</span></th><td><strong>9.2</strong></td><td><strong>8.9</strong></td><td>7.5</td></tr>
+<tr style="--paint:#62e6c3"><th scope="row"><a href="#sea">Seaspray Emerus</a><span class="cost">$59,900</span></th><td>8.9</td><td>8.6</td><td>8.4</td></tr>
+<tr style="--paint:#ffa37d"><th scope="row"><a href="#ruby">Royal Ruby Emerus</a><span class="cost">$29,900</span></th><td>8.6</td><td>8.4</td><td>8.4</td></tr></tbody></table>
 <h2>Where to find each car</h2>
-<div class="places"><article id="purple" style="--paint:#cc9aff"><small>TIGHT CORNERS</small><h3>Purple Drank Emerus</h3><p><b>Waxman Island</b> · Look for the shipping container at Chatfield Storage &amp; Logistics during the car-smuggling operation.</p><p>The highest asphalt handling rating here makes this my pick for switchbacks and short city blocks.</p><a href="#compare">Back to stats ↑</a></article>
-<article id="widow" style="--paint:#ff8299"><small>MIXED ROUTES</small><h3>Black Widow Emerus</h3><p><b>Port Vice City</b> · Check the docks for a yellow SCOOP container. Bring the Cut-Off Tool unlocked in Chapter 3.</p><p>It gives up some cornering grip to Purple Drank but accelerates harder between turns.</p><a href="#compare">Back to stats ↑</a></article>
-<article id="thrax" style="--paint:#6ce5ff"><small>LONG STRAIGHTS</small><h3>Andrew Node’s Thrax</h3><p><b>Starfish Island</b> · Complete the No Flusher collection to access Andrew Node’s garage. Registration costs $70,000.</p><p>The strongest speed and acceleration ratings here favor open roads. Brake early for sharp turns.</p><a href="#compare">Back to stats ↑</a></article>
-<article id="sea" style="--paint:#62e6c3"><small>MIXED ROUTES</small><h3>Seaspray Emerus</h3><p><b>North Capri</b> · Head to the northern tip of Capri in Mariana County and check the private garage beside the house.</p><p>Its three ratings match Black Widow’s. Pick whichever is closer if your route mixes turns and straights.</p><a href="#compare">Back to stats ↑</a></article>
-<article id="ruby" style="--paint:#ffa37d"><small>CITY ALTERNATIVE</small><h3>Royal Ruby Emerus</h3><p><b>Vespucci Island</b> · Check the small garage next to the gated entrance of Vespucci Mansion.</p><p>A useful alternative near the mansion. Purple Drank has the same acceleration and more grip.</p><a href="#compare">Back to stats ↑</a></article></div>
+<p>The cars below are illustrations. Use the map link for the in-game photo and exact pin on GTA Culture.</p>
+<div class="places"><article id="purple" style="--paint:#cc9aff"><small>TIGHT CORNERS</small><h3>Purple Drank Emerus</h3>
+<img src="purple.svg" width="600" height="242" loading="lazy" alt="Pearlescent purple Emerus illustration">
+<p class="fee">Registration <strong>$29,900</strong></p>
+<p><b>Waxman Island</b> · Look for the shipping container at Chatfield Storage &amp; Logistics during the car-smuggling operation.</p><p>The highest asphalt handling rating here makes this my pick for switchbacks and short city blocks.</p><a class="pin" href="https://gtaculture.com/map?p=standout-vehicles-progen-purple-drank-emerus">View Purple Drank Emerus map pin &amp; photo ↗</a>
+<a href="#compare">Back to stats ↑</a></article>
+<article id="widow" style="--paint:#ff8299"><small>MIXED ROUTES</small><h3>Black Widow Emerus</h3>
+<img src="widow.svg" width="600" height="242" loading="lazy" alt="Black with white stripes Emerus illustration">
+<p class="fee">Registration <strong>$29,900</strong></p>
+<p><b>Port Vice City</b> · Check the docks for a SCOOP container. Bring the Cut-Off Tool unlocked in Chapter 3.</p><p>It gives up some cornering grip to Purple Drank but accelerates harder between turns.</p><a class="pin" href="https://gtaculture.com/map?p=standout-vehicles-progen-black-widow-emerus">View Black Widow Emerus map pin &amp; photo ↗</a>
+<a href="#compare">Back to stats ↑</a></article>
+<article id="thrax" style="--paint:#6ce5ff"><small>LONG STRAIGHTS</small><h3>Andrew Node’s Thrax</h3>
+<img src="thrax.svg" width="600" height="242" loading="lazy" alt="Two-tone blue Thrax illustration">
+<p class="fee">Registration <strong>$70,000</strong></p>
+<p><b>Starfish Island</b> · Complete the No Flusher collection to access Andrew Node’s garage.</p><p>The strongest speed and acceleration ratings here favor open roads. Brake early for sharp turns.</p><a class="pin" href="https://gtaculture.com/map?p=standout-vehicles-truffade-andrew-node-s-thrax">View Andrew Node’s Thrax map pin &amp; photo ↗</a>
+<a href="#compare">Back to stats ↑</a></article>
+<article id="sea" style="--paint:#62e6c3"><small>MIXED ROUTES</small><h3>Seaspray Emerus</h3>
+<img src="sea.svg" width="600" height="242" loading="lazy" alt="Blue with orange racing stripes Emerus illustration">
+<p class="fee">Registration <strong>$59,900</strong></p>
+<p><b>North Capri</b> · Head to the northern tip of Capri in Mariana County and check the private garage beside the house.</p><p>Its three ratings match Black Widow’s. Pick whichever is closer if your route mixes turns and straights.</p><a class="pin" href="https://gtaculture.com/map?p=standout-vehicles-progen-seaspray-emerus">View Seaspray Emerus map pin &amp; photo ↗</a>
+<a href="#compare">Back to stats ↑</a></article>
+<article id="ruby" style="--paint:#ffa37d"><small>CITY ALTERNATIVE</small><h3>Royal Ruby Emerus</h3>
+<img src="ruby.svg" width="600" height="242" loading="lazy" alt="Ruby red Emerus illustration">
+<p class="fee">Registration <strong>$29,900</strong></p>
+<p><b>Vespucci Island</b> · Check the small garage next to the gated entrance of Vespucci Mansion.</p><p>A useful alternative near the mansion. Purple Drank has the same acceleration and more grip.</p><a class="pin" href="https://gtaculture.com/map?p=standout-vehicles-progen-royal-ruby-emerus">View Royal Ruby Emerus map pin &amp; photo ↗</a>
+<a href="#compare">Back to stats ↑</a></article></div>
 <h2>Sources &amp; method</h2>
 <p>VantaZero’s picks use reported ratings. We haven’t independently tested lap times or spawn locations. Story progress can affect access.</p>
-<p><a href="https://gtaculture.com/wiki/progen-emerus">GTA Culture’s Emerus guide</a> · <a href="https://sixthcitymap.com/guides/progen-emerus-gta-6-location">Sixth City Map’s variant comparison</a> · <a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/">PC Gamer’s Thrax stats</a></p>
+<p><a href="https://gtaculture.com/wiki/progen-emerus">GTA Culture’s Emerus guide</a> · <a href="https://sixthcitymap.com/guides/progen-emerus-gta-6-location">Sixth City Map’s variant comparison</a> · <a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/">PC Gamer’s Thrax stats</a> · <a href="https://gtaplaybook.com/gta6/answers/emerus/">GTA Playbook’s Black Widow fee</a></p>
 </main>
 <footer class="site-footer">
 
