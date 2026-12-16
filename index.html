@@ -19,6 +19,19 @@
 
     <!-- Website CSS -->
     <link rel="stylesheet" href="style.css?v=featured-guides">
+    <style>
+        #games { padding-bottom: 0; }
+        #featured-guides { padding-top: 36px; }
+        .guide-list { display: grid; gap: 18px; }
+        .guide-list .game-card { margin: 0; min-width: 0; }
+        .car-feature { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: center; gap: 24px; }
+        .car-feature img { display: block; width: 100%; border-radius: 10px; }
+        .guide-list h3 { margin-top: 0; }
+        .guide-list a { display: inline-block; margin-right: 16px; padding: 6px 0; }
+        @media (max-width: 720px) {
+            .car-feature { grid-template-columns: 1fr; gap: 18px; }
+        }
+    </style>
 </head>
 
 <body>
@@ -62,14 +75,30 @@
             <h2>Games</h2>
             <article class="game-card featured-game">
                 <h3>Grand Theft Auto VI</h3>
-                <p>Search the directory by mission name or browse 10 entries per page.</p>
+                <p>Explore Vice City and Leonida with our mission and vehicle guides.</p>
                 <a href="gta6.html">View GTA VI Game Hub →</a>
             </article>
-            <article class="game-card featured-game">
-                <h3>GTA VI car stats &amp; locations</h3>
-                <p>Compare the 10 fastest cars and pick a street racer for tight turns or long straights.</p>
-                <a href="gta6-cars.html">Compare cars →</a>
-            </article>
+        </section>
+
+        <section id="featured-guides" class="games-section" aria-labelledby="featured-title">
+            <h2 id="featured-title">Featured Guides</h2>
+            <div class="guide-list">
+                <article class="game-card featured-game car-feature">
+                    <img src="https://gtaculture.com/media/map/standout-vehicles-truffade-andrew-node-s-thrax-20261122.jpg" loading="lazy"
+                         alt="Andrew Node’s blue and black Thrax in its GTA VI garage">
+                    <div>
+                        <h3>Top 10 Fastest Cars in GTA VI</h3>
+                        <p>Compare speed, handling and registration costs, then open each car’s map to see where to find it.</p>
+                        <a href="gta6-cars.html#compare">Compare cars →</a>
+                        <a href="gta6-cars.html#main-content">Street racing picks →</a>
+                    </div>
+                </article>
+                <article class="game-card featured-game">
+                    <h3>GTA VI Story Missions</h3>
+                    <p>Search 99 practice walkthroughs by mission name. Locations and objectives are unverified.</p>
+                    <a href="gta6-directory.html">Browse missions →</a>
+                </article>
+            </div>
         </section>
     </main>
 
