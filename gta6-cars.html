@@ -29,7 +29,7 @@
 .cars th:first-child{text-align:left;width:43%}
 .cars th a{color:var(--paint)}
 .cars strong{color:#89f6ce}
-.cars .places{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px}
+.cars .places{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr));gap:16px}
 .places article{scroll-margin-top:110px;border:1px solid #34465f;border-top:4px solid var(--paint);background:#111e32;border-radius:12px;padding:20px}
 .places article:target{outline:2px solid var(--paint)}
 .places h3{font-size:1.25rem;color:var(--paint);margin:4px 0}
@@ -37,7 +37,12 @@
 @media(max-width:600px){.cars th,.cars td{padding:10px 3px;font-size:.86rem}.cars th:first-child{width:37%}.cars table{line-height:1.35}}
 .places img{width:100%;height:auto;display:block;border-radius:9px;margin-top:12px}
 .cars .fee{display:flex;justify-content:space-between;border-bottom:1px solid #34465f;padding-bottom:10px}
-.cars .pin{display:block;background:#203951;color:#b9f4ff;border-radius:8px;padding:12px;margin:16px 0;font-weight:700}
+.location iframe{display:block;width:100%;height:clamp(380px,60vh,530px);border:0;border-radius:10px}
+.places .credit,.places .location small{font-size:.85rem;letter-spacing:normal;font-weight:400}
+.places .location{background:transparent;border:0;padding:0;margin:0}
+.places .location[open] .pin{background:#2f536c}
+.places img{aspect-ratio:16/9;object-fit:contain;background:#060f1d}
+.cars .pin{display:list-item;cursor:pointer;background:#203951;color:#b9f4ff;border-radius:8px;padding:12px;margin:16px 0;font-weight:700}
 .cost{display:block;font-size:.85rem;color:#becde0;font-weight:400}
 </style></head>
 
@@ -82,31 +87,61 @@
 <tr style="--paint:#62e6c3"><th scope="row"><a href="#sea">Seaspray Emerus</a><span class="cost">$59,900</span></th><td>8.9</td><td>8.6</td><td>8.4</td></tr>
 <tr style="--paint:#ffa37d"><th scope="row"><a href="#ruby">Royal Ruby Emerus</a><span class="cost">$29,900</span></th><td>8.6</td><td>8.4</td><td>8.4</td></tr></tbody></table>
 <h2>Where to find each car</h2>
-<p>The cars below are illustrations. Use the map link for the in-game photo and exact pin on GTA Culture.</p>
+<p>Open “Map location” under any in-game screenshot to explore the area right here. Zoom in for nearby roads and landmarks.</p>
 <div class="places"><article id="purple" style="--paint:#cc9aff"><small>TIGHT CORNERS</small><h3>Purple Drank Emerus</h3>
-<img src="purple.svg" width="600" height="242" loading="lazy" alt="Pearlescent purple Emerus illustration">
+<img src="https://gtaculture.com/media/map/standout-vehicles-progen-purple-drank-emerus-20261122.jpg" loading="lazy" decoding="async" alt="Purple Drank Emerus in GTA VI">
 <p class="fee">Registration <strong>$29,900</strong></p>
-<p><b>Waxman Island</b> · Look for the shipping container at Chatfield Storage &amp; Logistics during the car-smuggling operation.</p><p>The highest asphalt handling rating here makes this my pick for switchbacks and short city blocks.</p><a class="pin" href="https://gtaculture.com/map?p=standout-vehicles-progen-purple-drank-emerus">View Purple Drank Emerus map pin &amp; photo ↗</a>
+<p><b>Waxman Island</b> · Look for the shipping container at Chatfield Storage &amp; Logistics during the car-smuggling operation.</p><p>The highest asphalt handling rating here makes this my pick for switchbacks and short city blocks.</p><details class="location">
+<summary class="pin">Map location · Waxman Island</summary>
+
+<iframe loading="lazy" title="Purple Drank Emerus location in GTA VI" src="https://gta6gps.com/embed?p=pin-916983" allowfullscreen></iframe>
+<small>Map by <a href="https://gta6gps.com/">GTA6 GPS</a></small>
+</details>
+<p class="credit">Screenshot via <a href="https://gtaculture.com/map?p=standout-vehicles-progen-purple-drank-emerus">GTA Culture</a></p>
 <a href="#compare">Back to stats ↑</a></article>
 <article id="widow" style="--paint:#ff8299"><small>MIXED ROUTES</small><h3>Black Widow Emerus</h3>
-<img src="widow.svg" width="600" height="242" loading="lazy" alt="Black with white stripes Emerus illustration">
+<img src="https://gtaculture.com/media/map/standout-vehicles-progen-black-widow-emerus-20261127.jpg" loading="lazy" decoding="async" alt="Black Widow Emerus in GTA VI">
 <p class="fee">Registration <strong>$29,900</strong></p>
-<p><b>Port Vice City</b> · Check the docks for a SCOOP container. Bring the Cut-Off Tool unlocked in Chapter 3.</p><p>It gives up some cornering grip to Purple Drank but accelerates harder between turns.</p><a class="pin" href="https://gtaculture.com/map?p=standout-vehicles-progen-black-widow-emerus">View Black Widow Emerus map pin &amp; photo ↗</a>
+<p><b>Port Vice City</b> · Check the docks for a SCOOP container. Bring the Cut-Off Tool unlocked in Chapter 3.</p><p>It gives up some cornering grip to Purple Drank but accelerates harder between turns.</p><details class="location">
+<summary class="pin">Map location · Port Vice City</summary>
+<p>Look for the Street Racer listed as “Progen Emerus” in the port container.</p>
+<iframe loading="lazy" title="Black Widow Emerus location in GTA VI" src="https://gta6gps.com/embed?p=pin-918946" allowfullscreen></iframe>
+<small>Map by <a href="https://gta6gps.com/">GTA6 GPS</a></small>
+</details>
+<p class="credit">Screenshot via <a href="https://gtaculture.com/map?p=standout-vehicles-progen-black-widow-emerus">GTA Culture</a></p>
 <a href="#compare">Back to stats ↑</a></article>
 <article id="thrax" style="--paint:#6ce5ff"><small>LONG STRAIGHTS</small><h3>Andrew Node’s Thrax</h3>
-<img src="thrax.svg" width="600" height="242" loading="lazy" alt="Two-tone blue Thrax illustration">
+<img src="https://gtaculture.com/media/map/standout-vehicles-truffade-andrew-node-s-thrax-20261122.jpg" loading="lazy" decoding="async" alt="Andrew Node’s Thrax in GTA VI">
 <p class="fee">Registration <strong>$70,000</strong></p>
-<p><b>Starfish Island</b> · Complete the No Flusher collection to access Andrew Node’s garage.</p><p>The strongest speed and acceleration ratings here favor open roads. Brake early for sharp turns.</p><a class="pin" href="https://gtaculture.com/map?p=standout-vehicles-truffade-andrew-node-s-thrax">View Andrew Node’s Thrax map pin &amp; photo ↗</a>
+<p><b>Starfish Island</b> · Complete the No Flusher collection to access Andrew Node’s garage.</p><p>The strongest speed and acceleration ratings here favor open roads. Brake early for sharp turns.</p><details class="location">
+<summary class="pin">Map location · Starfish Island</summary>
+
+<iframe loading="lazy" title="Andrew Node’s Thrax location in GTA VI" src="https://gta6gps.com/embed?p=pin-916968" allowfullscreen></iframe>
+<small>Map by <a href="https://gta6gps.com/">GTA6 GPS</a></small>
+</details>
+<p class="credit">Screenshot via <a href="https://gtaculture.com/map?p=standout-vehicles-truffade-andrew-node-s-thrax">GTA Culture</a></p>
 <a href="#compare">Back to stats ↑</a></article>
 <article id="sea" style="--paint:#62e6c3"><small>MIXED ROUTES</small><h3>Seaspray Emerus</h3>
-<img src="sea.svg" width="600" height="242" loading="lazy" alt="Blue with orange racing stripes Emerus illustration">
+<img src="https://gtaculture.com/media/map/standout-vehicles-progen-seaspray-emerus-20261127.jpg" loading="lazy" decoding="async" alt="Seaspray Emerus in GTA VI">
 <p class="fee">Registration <strong>$59,900</strong></p>
-<p><b>North Capri</b> · Head to the northern tip of Capri in Mariana County and check the private garage beside the house.</p><p>Its three ratings match Black Widow’s. Pick whichever is closer if your route mixes turns and straights.</p><a class="pin" href="https://gtaculture.com/map?p=standout-vehicles-progen-seaspray-emerus">View Seaspray Emerus map pin &amp; photo ↗</a>
+<p><b>North Capri</b> · Head to the northern tip of Capri in Mariana County and check the private garage beside the house.</p><p>Its three ratings match Black Widow’s. Pick whichever is closer if your route mixes turns and straights.</p><details class="location">
+<summary class="pin">Map location · North Capri</summary>
+
+<iframe loading="lazy" title="Seaspray Emerus location in GTA VI" src="https://gta6gps.com/embed?p=pin-918675" allowfullscreen></iframe>
+<small>Map by <a href="https://gta6gps.com/">GTA6 GPS</a></small>
+</details>
+<p class="credit">Screenshot via <a href="https://gtaculture.com/map?p=standout-vehicles-progen-seaspray-emerus">GTA Culture</a></p>
 <a href="#compare">Back to stats ↑</a></article>
 <article id="ruby" style="--paint:#ffa37d"><small>CITY ALTERNATIVE</small><h3>Royal Ruby Emerus</h3>
-<img src="ruby.svg" width="600" height="242" loading="lazy" alt="Ruby red Emerus illustration">
+<img src="https://gtaculture.com/media/map/standout-vehicles-progen-royal-ruby-emerus-20261202.jpg" loading="lazy" decoding="async" alt="Royal Ruby Emerus in GTA VI">
 <p class="fee">Registration <strong>$29,900</strong></p>
-<p><b>Vespucci Island</b> · Check the small garage next to the gated entrance of Vespucci Mansion.</p><p>A useful alternative near the mansion. Purple Drank has the same acceleration and more grip.</p><a class="pin" href="https://gtaculture.com/map?p=standout-vehicles-progen-royal-ruby-emerus">View Royal Ruby Emerus map pin &amp; photo ↗</a>
+<p><b>Vespucci Island</b> · Check the small garage next to the gated entrance of Vespucci Mansion.</p><p>A useful alternative near the mansion. Purple Drank has the same acceleration and more grip.</p><details class="location">
+<summary class="pin">Map location · Vespucci Island</summary>
+
+<iframe loading="lazy" title="Royal Ruby Emerus location in GTA VI" src="https://gta6gps.com/embed?p=pin-916984" allowfullscreen></iframe>
+<small>Map by <a href="https://gta6gps.com/">GTA6 GPS</a></small>
+</details>
+<p class="credit">Screenshot via <a href="https://gtaculture.com/map?p=standout-vehicles-progen-royal-ruby-emerus">GTA Culture</a></p>
 <a href="#compare">Back to stats ↑</a></article></div>
 <h2>Sources &amp; method</h2>
 <p>VantaZero’s picks use reported ratings. We haven’t independently tested lap times or spawn locations. Story progress can affect access.</p>
