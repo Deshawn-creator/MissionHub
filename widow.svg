@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 242">
+<title>Black with white stripes • Emerus illustration</title>
+<defs>
+<linearGradient id="paint" x2="0" y2="1"><stop stop-color="#f2f5ff"/><stop offset=".27" stop-color="#353948"/><stop offset=".48" stop-color="#353948"/><stop offset=".8" stop-color="#121527"/><stop offset="1" stop-color="#353948"/></linearGradient>
+<linearGradient id="glass" x2=".8" y2="1"><stop stop-color="#7895af"/><stop offset=".5" stop-color="#17273d"/><stop offset="1" stop-color="#060d1a"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#353948" stop-opacity=".55"/><stop offset="1" stop-color="#080f20"/></radialGradient>
+<g id="wheel"><circle r="46" fill="#070a10" stroke="#384053" stroke-width="2"/><circle r="35" fill="#1b2231" stroke="#94a6ba" stroke-width="3"/><circle r="24" fill="none" stroke="#485464" stroke-width="9"/><path d="M19 -16A25 25 0 0 1 19 16" stroke="#ff6736" stroke-width="8" fill="none"/>
+<path transform="rotate(0)" fill="#a5b5cb" d="M-3 0L-6 -33L-2 -33L4 0Z"/><path transform="rotate(36)" fill="#a5b5cb" d="M-3 0L-6 -33L-2 -33L4 0Z"/><path transform="rotate(72)" fill="#a5b5cb" d="M-3 0L-6 -33L-2 -33L4 0Z"/><path transform="rotate(108)" fill="#a5b5cb" d="M-3 0L-6 -33L-2 -33L4 0Z"/><path transform="rotate(144)" fill="#a5b5cb" d="M-3 0L-6 -33L-2 -33L4 0Z"/><path transform="rotate(180)" fill="#a5b5cb" d="M-3 0L-6 -33L-2 -33L4 0Z"/><path transform="rotate(216)" fill="#a5b5cb" d="M-3 0L-6 -33L-2 -33L4 0Z"/><path transform="rotate(252)" fill="#a5b5cb" d="M-3 0L-6 -33L-2 -33L4 0Z"/><path transform="rotate(288)" fill="#a5b5cb" d="M-3 0L-6 -33L-2 -33L4 0Z"/><path transform="rotate(324)" fill="#a5b5cb" d="M-3 0L-6 -33L-2 -33L4 0Z"/>
+<circle r="9" fill="#0c1320" stroke="#637187" stroke-width="3"/></g></defs>
+<rect width="600" height="242" fill="url(#halo)"/>
+<path d="M0 188H600M0 204H600M0 225H600M25 242L180 188M575 242L420 188" stroke="#ffffff" opacity=".09"/>
+<ellipse cx="303" cy="208" rx="278" ry="13" fill="#040816"/>
+<path d="M495 115L514 74H484L480 63H563L561 78H537L531 119Z" fill="#0b101b" stroke="#798499"/>
+<path d="M24 173L49 143L105 122L179 112L264 62Q282 50 354 58L437 93L538 101L569 130L553 181L484 195H59Z" fill="url(#paint)" stroke="#353948" stroke-width="2"/>
+<path d="M187 111Q262 54 319 61L337 63L313 105Z M348 64L411 95L333 104Z" fill="url(#glass)" stroke="#080f1d" stroke-width="4"/>
+<path d="M31 166L62 145L95 145L69 164Z M175 189L375 172L420 182L409 197H169Z M520 191L564 150L559 184Z" fill="#060d19"/>
+<path d="M53 143L113 124L94 138Z" fill="#d3ffff"/><path d="M515 121H562" stroke="#ff465b" stroke-width="6"/>
+<path d="M206 168L411 112L358 167Z" fill="#060e1c"/><path d="M210 165L392 118L284 157Z" fill="#344461"/>
+<path d="M184 113L212 175L343 171L369 113M31 175L107 182M527 179L557 156" fill="none" stroke="#080e1b" stroke-width="2"/>
+<path d="M110 124L212 110L319 108M383 101L509 108" fill="none" stroke="#fff" opacity=".6" stroke-width="2"/>
+<path d="M55 142L176 111L212 111L69 144ZM203 182L403 158L392 170L208 190ZM422 94L539 101L552 114L437 105Z" fill="#f2f5ff"/>
+<path d="M24 177L109 187M180 198H412M512 194L561 183" stroke="#060b17" stroke-width="8"/>
+<use href="#wheel" x="139" y="164"/><use href="#wheel" x="468" y="164"/>
+</svg>
