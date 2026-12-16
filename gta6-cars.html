@@ -46,7 +46,9 @@
 .cost{display:block;font-size:.85rem;color:#becde0;font-weight:400}
 .spot{position:relative}.places .spot img{aspect-ratio:auto;height:auto}
 .spot.status:after{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fb415e;border:3px solid white;border-radius:50%;width:14px;height:14px;box-shadow:0 0 0 5px #1b172590}
-</style></head>
+</style>    <link rel="stylesheet" href="guides.css">
+    <script src="guides.js" defer></script>
+</head>
 
 <body>
 
@@ -68,7 +70,14 @@
     <div class="nav-links">
        <a href="index.html">Home</a>
         <a href="index.html#games">Games</a>
-        <a href="gta6-directory.html">Guides</a>
+        <details class="guide-menu">
+                <summary>Guides</summary>
+                <div class="guide-options">
+                    <a href="gta6-directory.html#walkthroughs">Walkthroughs</a>
+                    <a href="gta6-directory.html#side-missions">Side Missions</a>
+                    <a href="gta6-directory.html#achievements">100% Achievements</a>
+                </div>
+            </details>
     <a class="active" aria-current="page" href="gta6-cars.html">Cars</a></div>
 
 </nav>
