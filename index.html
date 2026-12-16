@@ -14,13 +14,25 @@
 
     <!-- SEO: Website Description -->
     <meta name="description"
-          content="Compare GTA VI car stats, locations and street racing picks or browse 99 unverified practice walkthroughs.">
+          content="Choose a game on VantaZero. Browse GTA VI walkthroughs and vehicle guides, with Elden Ring guides coming soon.">
 <meta name="google-site-verification" content="dbKmy8jJhe4h7vlhuakWA9w3L3gH9EgUnJ3etNi1mDU" />
 
     <!-- Website CSS -->
     <link rel="stylesheet" href="style.css?v=featured-guides">
     <style>
-        #games { padding-bottom: 0; }
+        #games { padding-bottom: 0; scroll-margin-top: 75px; }
+        #games h1 { font-size: clamp(2rem,5vw,3.25rem); margin: 0 0 24px; }
+        .library { display:grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,320px),1fr)); gap:20px; }
+        .choice { display:flex; flex-direction:column; overflow:hidden; background:#1c293f; border:1px solid #41516a; border-radius:16px; color:#fff; text-decoration:none; }
+        a.choice:hover, a.choice:focus-visible { border-color:#80edff; outline:2px solid #80edff; outline-offset:3px; }
+        .choice svg { display:block; width:100%; height:auto; }
+        .choice div { padding:22px; }
+        .library .choice h2 { font-size:1.55rem; margin:10px 0; }
+        .choice small { color:#81edff; font-weight:700; letter-spacing:.12em; }
+        .choice .soon { color:#ffda87; }
+        .choice p { color:#ced9e9; line-height:1.55; margin:0; }
+        .choice strong { display:block; margin-top:16px; color:#c5a6ff; }
+        #featured-guides { scroll-margin-top:75px; }
         #featured-guides { padding-top: 36px; }
         .guide-list { display: grid; gap: 18px; }
         .guide-list .game-card { margin: 0; min-width: 0; }
@@ -54,8 +66,8 @@
     <div class="nav-links">
        <a href="index.html" class="active" aria-current="page">Home</a>
         <a href="index.html#games">Games</a>
-        <a href="gta6-directory.html">Guides</a>
-            <a href="gta6-cars.html">Cars</a>
+        <a href="#featured-guides">Guides</a>
+            <a href="gta6-cars.html">GTA VI Cars</a>
     </div>
 
 </nav>
@@ -64,24 +76,46 @@
   </header>
 
     <main id="main-content">
-        <section class="hero">
-            <h1>GTA VI <span>Guides</span></h1>
-            <p>Find fast cars, compare street racing picks or explore 99 unverified practice walkthroughs.</p>
-            <a href="gta6-directory.html" class="btn">Browse GTA VI Walkthroughs →</a>
-            <a class="btn" href="gta6-cars.html">Top 10 fastest cars →</a>
-        </section>
-
-        <section id="games" class="games-section">
-            <h2>Games</h2>
-            <article class="game-card featured-game">
-                <h3>Grand Theft Auto VI</h3>
-                <p>Explore Vice City and Leonida with our mission and vehicle guides.</p>
-                <a href="gta6.html">View GTA VI Game Hub →</a>
-            </article>
+        <section id="games" class="games-section" aria-labelledby="choose-game">
+            <h1 id="choose-game">Choose your game</h1>
+            <div class="library">
+                <a class="choice" href="gta6-directory.html">
+                    <svg viewBox="0 0 480 150" aria-hidden="true">
+                        <defs><linearGradient id="sunset" x2="0" y2="1"><stop stop-color="#392475"/><stop offset=".68" stop-color="#e45694"/><stop offset="1" stop-color="#ffb07b"/></linearGradient></defs>
+                        <path fill="url(#sunset)" d="M0 0h480v150H0z"/>
+                        <circle cx="315" cy="91" r="56" fill="#ffce88"/>
+                        <path fill="#543062" d="M0 120V78h35V55h30v40h50V62h26v20h42V38h23v68h30V76h34v25h76V88h33V48h26v42h38V65h37v85H0z"/>
+                        <path fill="#171b38" d="M0 150V95h52v25h68V82h32v32h45V96h42v29h36v-13h68V98h28v18h48V82h38v30h23v38z"/>
+                        <path fill="#171b38" d="M64 150Q98 98 95 47Q55 50 38 78Q45 42 79 39Q43 28 22 43Q48 13 90 32Q81 12 55 4Q88 2 102 32Q132 6 165 20Q131 22 112 41Q159 35 174 69Q136 48 107 50Q136 65 130 94Q118 72 102 58Q100 113 83 150Z"/>
+                        <path stroke="#68e0ee" stroke-width="3" d="M127 91h17m-17 9h17m61 6h24m-24 8h24m198-20h21m-21 9h21"/>
+                    </svg>
+                    <div><small>WALKTHROUGHS AVAILABLE</small>
+                        <h2>Grand Theft Auto VI</h2>
+                        <p>Search 99 practice missions with unverified objectives and locations.</p>
+                        <strong>Browse walkthroughs →</strong>
+                    </div>
+                </a>
+                <article class="choice">
+                    <svg viewBox="0 0 480 150" aria-hidden="true">
+                        <defs><linearGradient id="mist" x2="0" y2="1"><stop stop-color="#143235"/><stop offset="1" stop-color="#d1aa60"/></linearGradient></defs>
+                        <path fill="url(#mist)" d="M0 0h480v150H0z"/>
+                        <circle cx="166" cy="69" r="45" fill="#ffdc87" opacity=".8"/>
+                        <path fill="#495548" d="M0 100L65 42l44 44 26-5 62 28 88-68 36 28 49-25 110 77v29H0Z"/>
+                        <path fill="#243834" d="M0 70l110 56 78-12 120-37 40 21 80-39 52 12v79H0Z"/>
+                        <path fill="#102425" d="M0 99l52 13 62 30 90-12 66-31 21-1V58l9-25 9 25v13h10V34l12-30 11 30v27h10V47l8-19 8 19v41l35 22 77-24v64H0Z"/>
+                        <path stroke="#ffd784" stroke-width="3" d="M330 41v10m0 5v8m-30 0v8m60-15v8"/>
+                    </svg>
+                    <div><small class="soon">COMING SOON</small>
+                        <h2>Elden Ring</h2>
+                        <p>Explore the Lands Between with our upcoming walkthroughs.</p>
+                    </div>
+                </article>
+            </div>
         </section>
 
         <section id="featured-guides" class="games-section" aria-labelledby="featured-title">
             <h2 id="featured-title">Featured Guides</h2>
+            <p><a href="gta6.html" style="color:#81edff">View all GTA VI guides →</a></p>
             <div class="guide-list">
                 <article class="game-card featured-game car-feature">
                     <img src="https://gtaculture.com/media/map/standout-vehicles-truffade-andrew-node-s-thrax-20261122.jpg" loading="lazy"
@@ -120,7 +154,7 @@
 
             <a href="index.html">Home</a>
             <a href="index.html#games">Games</a>
-            <a href="gta6-directory.html">Guides</a>
+            <a href="#featured-guides">Guides</a>
             <a href="gta6-cars.html">Cars</a>
         </div>
 
@@ -130,7 +164,7 @@
         <p>© 2026 VantaZero. All rights reserved.</p>
         <p>
             Independent gaming guide website.
-            Not affiliated with Rockstar Games.
+            Not affiliated with the game publishers.
         </p>
     </div>
 
